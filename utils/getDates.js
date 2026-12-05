@@ -11,12 +11,12 @@
 // }
 
 export const getWeek = () => {
-    let week = 5;
+    let week = 6;
     return week;
 }
 
 export const getPriorWeek = () => {
-    let week = 4;
+    let week = 5;
     return week;
 }
 
@@ -24,12 +24,12 @@ export const getPriorWeek = () => {
 export const getPollDate = () => {};
 
 export const getOpenDate = () => {
-    let date = new Date('28 November 2026 15:00 UTC');
+    let date = new Date('5 December 2026 15:00 UTC');
 	return date;
 };
 
 export const getCloseDate = () => {
-    let date = new Date('30 November 2026 15:00 UTC');
+    let date = new Date('7 December 2026 15:00 UTC');
 	return date;
 };
 
